@@ -424,3 +424,12 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+ # Notes app
+ bin/
+ obj/
+ .vs/
+ *.user
+ notes.json
+ notes.json.bak
+ unit_test_log.txt
