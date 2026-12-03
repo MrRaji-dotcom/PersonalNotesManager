@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Console test runner. It uses the same Model / Business / Data source files as the
+       main application, so no Windows Forms (and no extra packages) are needed here. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>NotesApp.Tests</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\NotesApp\Models\*.cs" />
+    <Compile Include="..\NotesApp\Business\*.cs" />
+    <Compile Include="..\NotesApp\Data\*.cs" />
+  </ItemGroup>
+
+</Project>
