@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NotesApp", "NotesApp\NotesApp.csproj", "{A1F3C0D2-5B7E-4C2A-9E11-3D6B8F4A7C01}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NotesApp.Tests", "NotesApp.Tests\NotesApp.Tests.csproj", "{B28E7120-0FFA-4368-B3B6-FCA77B17C049}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1F3C0D2-5B7E-4C2A-9E11-3D6B8F4A7C01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1F3C0D2-5B7E-4C2A-9E11-3D6B8F4A7C01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1F3C0D2-5B7E-4C2A-9E11-3D6B8F4A7C01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1F3C0D2-5B7E-4C2A-9E11-3D6B8F4A7C01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B28E7120-0FFA-4368-B3B6-FCA77B17C049}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B28E7120-0FFA-4368-B3B6-FCA77B17C049}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B28E7120-0FFA-4368-B3B6-FCA77B17C049}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B28E7120-0FFA-4368-B3B6-FCA77B17C049}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C5E9D14-2A6B-4F83-B0D1-9E4A6C8F2B35}
+	EndGlobalSection
+EndGloba
